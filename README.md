@@ -48,3 +48,24 @@ source ~/.bashrc
 [download](https://github.com/subframe7536/maple-font/releases/tag/v7.9)
 
 在各种terminal使用Maple-Mono-NF-CN字体
+
+e.g. vscode settings.json font
+
+```json
+{
+    "workbench.colorTheme": "Monokai Pro",
+    "workbench.iconTheme": "Monokai Pro Icons",
+    "terminal.integrated.fontFamily": "Maple Mono NF CN",
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "scminput": false
+    },
+    "git.autofetch": true,
+    "[markdown]": {
+        "editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
+    },
+    "editor.fontFamily": "'Maple Mono NF CN', monospace",
+    "editor.fontLigatures": true
+}
+```
