@@ -53,19 +53,19 @@ e.g. vscode settings.json font
 
 ```json
 {
-    "workbench.colorTheme": "Monokai Pro",
-    "workbench.iconTheme": "Monokai Pro Icons",
-    "terminal.integrated.fontFamily": "Maple Mono NF CN",
-    "github.copilot.enable": {
-        "*": true,
-        "plaintext": false,
-        "scminput": false
-    },
-    "git.autofetch": true,
-    "[markdown]": {
-        "editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
-    },
-    "editor.fontFamily": "'Maple Mono NF CN', monospace",
-    "editor.fontLigatures": true
+  "workbench.colorTheme": "Monokai Pro",
+  "workbench.iconTheme": "Monokai Pro Icons",
+  "terminal.integrated.fontFamily": "Maple Mono NF CN",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "scminput": false
+  },
+  "git.autofetch": true,
+  "[markdown]": {
+    "editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
+  },
+  "editor.fontFamily": "'Maple Mono NF CN', monospace",
+  "editor.fontLigatures": true
 }
 ```
